@@ -2,6 +2,8 @@
 
 A beginner-friendly, cost-conscious **AWS Networking Mini Project** built with **Terraform** for **Windows PowerShell** in the **Asia Pacific (Sydney) — `ap-southeast-2`** region.
 
+> **Region Note:** While the initial college workbook planned for `ap-south-1` (Mumbai), the target AWS account (`349319989962`) enforces an Organization Service Control Policy (`p-7eubunmz`) that restricts EC2/VPC operations to **`ap-southeast-2` (Sydney)**. All Terraform files, diagrams, live tests, and documentation in this repository consistently use **`ap-southeast-2`**.
+
 ---
 
 ## Project Overview
